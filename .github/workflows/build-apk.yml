@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unzip project
-        run: unzip -o STELLAR_SHIFT_1.0_SOURCE.zip -d project
+        run: unzip -o STELLAR_SHIFT_1.0_GITHUB.zip -d project
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
